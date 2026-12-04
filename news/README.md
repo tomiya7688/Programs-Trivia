@@ -21,6 +21,7 @@ Programs-Triviaはトリビアだけじゃないんだぜ。
 ## 月別アーカイブ
 
 - [2026年のニュース](2026/README.md) — 月ごとの一覧なんだぜ
+- [2026年12月](2026/12/README.md) — 11月末〜12月の開発ニュースなんだぜ
 - [2026年11月](2026/11/README.md) — AIエージェントやAIアプリの話題なんだぜ
 - [2026年10月](2026/10/README.md) — Tech・GitHubの話題なんだぜ
 - [2026年9月](2026/09/README.md) — Tomiyaのニュースなんだぜ
@@ -29,6 +30,8 @@ Programs-Triviaはトリビアだけじゃないんだぜ。
 
 ### Tech News — 技術のリリース・発表なんだぜ
 
+- [Rust 1.100.1はIteratorが見えなくなる不具合を直したんだぜ！](2026/12/tech/2026-12-04-Rust1.100.1でIterator推論の退行を修正.md) — 2026-12-04
+- [JetBrainsのCopilotが定期タスクを実行するんだぜ！ ただしプレビューなんだぜ！](2026/12/tech/2026-12-04-Copilot-JetBrainsに定期自動実行.md) — 2026-12-04
 - [GitHub Issuesに7つの状態が来たんだぜ！ MCP対応のRepository Boardsもプレビューだぜ！](2026/11/tech/2026-11-23-GitHub-Issue-StatusesとRepository-Boards.md) — 2026-11-26
 - [GHES 3.23 RC、閉域網のCopilot CLIとAI秘密検出が来るんだぜ！](2026/11/tech/2026-11-20-GHES3.23RCで閉域網AI秘密検出.md) — 2026-11-26
 - [Rust 1.100でnever型が10年越しに安定化、依存更新にも待機期間なんだぜ！](2026/11/tech/2026-11-19-Rust1.100でnever型と依存更新の待機期間.md) — 2026-11-19
