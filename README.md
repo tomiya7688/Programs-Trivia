@@ -9,6 +9,8 @@
 トリビアだけじゃなく、技術の新しい発表やGitHubの注目リポジトリ、Tomiya製プロジェクトのニュースも書いていくんだぜ！
 
 - [ニュース一覧と編集方針](news/README.md)
+- [Rust 1.100.1はIteratorが見えなくなる不具合を直したんだぜ！](news/2026/12/tech/2026-12-04-Rust1.100.1でIterator推論の退行を修正.md)
+- [JetBrainsのCopilotが定期タスクを実行するんだぜ！ ただしプレビューなんだぜ！](news/2026/12/tech/2026-12-04-Copilot-JetBrainsに定期自動実行.md)
 - [GitHub Issuesに7つの状態が来たんだぜ！ MCP対応のRepository Boardsもプレビューだぜ！](news/2026/11/tech/2026-11-23-GitHub-Issue-StatusesとRepository-Boards.md)
 - [AIに直近30日のネットを調べさせるんだぜ！ last30days-skill v4.6.0がTrending入りだぜ！](news/2026/11/github-trending/2026-11-22-last30days-skill-v4.6.0.md)
 - [GHES 3.23 RC、閉域網のCopilot CLIとAI秘密検出が来るんだぜ！](news/2026/11/tech/2026-11-20-GHES3.23RCで閉域網AI秘密検出.md)
