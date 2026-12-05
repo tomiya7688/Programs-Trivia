@@ -9,6 +9,7 @@
 トリビアだけじゃなく、技術の新しい発表やGitHubの注目リポジトリ、Tomiya製プロジェクトのニュースも書いていくんだぜ！
 
 - [ニュース一覧と編集方針](news/README.md)
+- [GitHub OAuthの戻り先URLに#があると認証できなくなるんだぜ！](news/2026/12/tech/2026-12-06-GitHub-OAuthリダイレクトのフラグメント廃止.md)
 - [Rust 1.100.1はIteratorが見えなくなる不具合を直したんだぜ！](news/2026/12/tech/2026-12-04-Rust1.100.1でIterator推論の退行を修正.md)
 - [JetBrainsのCopilotが定期タスクを実行するんだぜ！ ただしプレビューなんだぜ！](news/2026/12/tech/2026-12-04-Copilot-JetBrainsに定期自動実行.md)
 - [GitHub Issuesに7つの状態が来たんだぜ！ MCP対応のRepository Boardsもプレビューだぜ！](news/2026/11/tech/2026-11-23-GitHub-Issue-StatusesとRepository-Boards.md)

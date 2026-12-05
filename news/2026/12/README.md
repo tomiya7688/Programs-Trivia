@@ -6,6 +6,7 @@
 
 ## Tech Newsなんだぜ
 
+- [GitHub OAuthの戻り先URLに#があると認証できなくなるんだぜ！](tech/2026-12-06-GitHub-OAuthリダイレクトのフラグメント廃止.md) — 2026-12-06
 - [Rust 1.100.1はIteratorが見えなくなる不具合を直したんだぜ！](tech/2026-12-04-Rust1.100.1でIterator推論の退行を修正.md) — 2026-12-04
 - [JetBrainsのCopilotが定期タスクを実行するんだぜ！ ただしプレビューなんだぜ！](tech/2026-12-04-Copilot-JetBrainsに定期自動実行.md) — 2026-12-04
 
