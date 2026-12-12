@@ -11,3 +11,9 @@
 - [Rust 1.100.1はIteratorが見えなくなる不具合を直したんだぜ！](tech/2026-12-04-Rust1.100.1でIterator推論の退行を修正.md) — 2026-12-04
 - [JetBrainsのCopilotが定期タスクを実行するんだぜ！ ただしプレビューなんだぜ！](tech/2026-12-04-Copilot-JetBrainsに定期自動実行.md) — 2026-12-04
 
+
+## GitHub Trendingなんだぜ
+
+- [OrcaはAIエージェントの指揮室なんだぜ！ Claude CodeやCodexを束ねるんだぜ！](github-trending/2026-12-12-Orcaで複数AIエージェントを指揮.md) — 2026-12-12
+- [AGENTS.mdの次はDESIGN.mdなんだぜ！ AIに画面の世界観を渡すんだぜ！](github-trending/2026-12-12-DESIGNmdでAIにデザインを伝える.md) — 2026-12-12
+- [AIの説明を図とPRウォークスルーにするんだぜ！ Archifyが面白いんだぜ！](github-trending/2026-12-12-ArchifyでAIの説明を図解する.md) — 2026-12-12
