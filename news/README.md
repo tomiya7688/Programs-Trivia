@@ -77,6 +77,9 @@ Programs-Triviaはトリビアだけじゃないんだぜ。
 
 ### GitHub Trending — 注目のリポジトリなんだぜ
 
+- [OrcaはAIエージェントの指揮室なんだぜ！ Claude CodeやCodexを束ねるんだぜ！](2026/12/github-trending/2026-12-12-Orcaで複数AIエージェントを指揮.md) — 2026-12-12
+- [AGENTS.mdの次はDESIGN.mdなんだぜ！ AIに画面の世界観を渡すんだぜ！](2026/12/github-trending/2026-12-12-DESIGNmdでAIにデザインを伝える.md) — 2026-12-12
+- [AIの説明を図とPRウォークスルーにするんだぜ！ Archifyが面白いんだぜ！](2026/12/github-trending/2026-12-12-ArchifyでAIの説明を図解する.md) — 2026-12-12
 - [AIに直近30日のネットを調べさせるんだぜ！ last30days-skill v4.6.0がTrending入りだぜ！](2026/11/github-trending/2026-11-22-last30days-skill-v4.6.0.md) — 2026-11-26
 - [AIスキルにもCIが必要なんだぜ！ NVIDIA SkillEvaluator 1.0.1がTrendingに来たぜ！](2026/11/github-trending/2026-11-19-NVIDIAのSkillEvaluatorでAIスキルを検証.md) — 2026-11-19
 - [AIに古いWebを書かせないんだぜ！ Modern Web Guidance 1.0が正式版だぜ！](2026/11/github-trending/2026-11-12-Modern-Web-GuidanceでAIの古いWeb実装を改善.md) — 2026-11-12

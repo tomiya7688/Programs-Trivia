@@ -9,6 +9,9 @@
 トリビアだけじゃなく、技術の新しい発表やGitHubの注目リポジトリ、Tomiya製プロジェクトのニュースも書いていくんだぜ！
 
 - [ニュース一覧と編集方針](news/README.md)
+- [OrcaはAIエージェントの指揮室なんだぜ！ Claude CodeやCodexを束ねるんだぜ！](news/2026/12/github-trending/2026-12-12-Orcaで複数AIエージェントを指揮.md)
+- [AGENTS.mdの次はDESIGN.mdなんだぜ！ AIに画面の世界観を渡すんだぜ！](news/2026/12/github-trending/2026-12-12-DESIGNmdでAIにデザインを伝える.md)
+- [AIの説明を図とPRウォークスルーにするんだぜ！ Archifyが面白いんだぜ！](news/2026/12/github-trending/2026-12-12-ArchifyでAIの説明を図解する.md)
 - [GitHubのコミットIDが64桁になるんだぜ！？ SHA-256リポジトリがプレビュー開始だぜ！](news/2026/12/tech/2026-12-06-GitHubでSHA256リポジトリがプレビュー.md)
 - [GitHub OAuthの戻り先URLに#があると認証できなくなるんだぜ！](news/2026/12/tech/2026-12-06-GitHub-OAuthリダイレクトのフラグメント廃止.md)
 - [Rust 1.100.1はIteratorが見えなくなる不具合を直したんだぜ！](news/2026/12/tech/2026-12-04-Rust1.100.1でIterator推論の退行を修正.md)
