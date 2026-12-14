@@ -14,6 +14,7 @@
 
 ## GitHub Trendingなんだぜ
 
+- [長尺動画をAIが切り抜くんだぜ！ AutoClipはローカル処理とMCPに対応だぜ！](github-trending/2026-12-15-AutoClipで長尺動画をローカル切り抜き.md) — 2026-12-15
 - [OrcaはAIエージェントの指揮室なんだぜ！ Claude CodeやCodexを束ねるんだぜ！](github-trending/2026-12-12-Orcaで複数AIエージェントを指揮.md) — 2026-12-12
 - [AGENTS.mdの次はDESIGN.mdなんだぜ！ AIに画面の世界観を渡すんだぜ！](github-trending/2026-12-12-DESIGNmdでAIにデザインを伝える.md) — 2026-12-12
 - [AIの説明を図とPRウォークスルーにするんだぜ！ Archifyが面白いんだぜ！](github-trending/2026-12-12-ArchifyでAIの説明を図解する.md) — 2026-12-12
