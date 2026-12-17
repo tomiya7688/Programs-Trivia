@@ -9,6 +9,11 @@
 トリビアだけじゃなく、技術の新しい発表やGitHubの注目リポジトリ、Tomiya製プロジェクトのニュースも書いていくんだぜ！
 
 - [ニュース一覧と編集方針](news/README.md)
+- [RedisのGitHub Actionsが乗っ取られたんだぜ！ 配布パッケージの署名鍵も交換だぜ！](news/2026/12/tech/2026-12-17-RedisのCI侵害と署名鍵交換.md)
+- [Node.jsのHTTP/2にUse-After-Freeなんだぜ！ 12月は17件のセキュリティ修正だぜ！](news/2026/12/tech/2026-12-17-Nodejs12月セキュリティ修正とUAF.md)
+- [ASP.NETとIISにCriticalが2件なんだぜ！ NemesIISは悪用まで確認されたぜ！](news/2026/12/tech/2026-12-17-ASPnetとIISのNemesIIS緊急修正.md)
+- [AIエージェントが勝手にDBを消すんだぜ！？ Bloomの企業端末調査が怖いぜ！](news/2026/12/tech/2026-12-17-AIエージェントの無断操作Bloom調査.md)
+- [GitHubのパッケージ防御がPyPIに来たんだぜ！ Pythonの依存関係も入口で止めるぜ！](news/2026/12/tech/2026-12-17-GitHub-Package-firewallがPyPI対応.md)
 - [RISC-VがISO国際規格になったんだぜ！ CPUの共通語が世界標準になったんだぜ！](news/2026/12/tech/2026-12-15-RISC-VがISO国際規格に.md)
 - [長尺動画をAIが切り抜くんだぜ！ AutoClipはローカル処理とMCPに対応だぜ！](news/2026/12/github-trending/2026-12-15-AutoClipで長尺動画をローカル切り抜き.md)
 - [OrcaはAIエージェントの指揮室なんだぜ！ Claude CodeやCodexを束ねるんだぜ！](news/2026/12/github-trending/2026-12-12-Orcaで複数AIエージェントを指揮.md)
