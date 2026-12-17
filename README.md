@@ -9,7 +9,9 @@
 トリビアだけじゃなく、技術の新しい発表やGitHubの注目リポジトリ、Tomiya製プロジェクトのニュースも書いていくんだぜ！
 
 - [ニュース一覧と編集方針](news/README.md)
+- [PythonにNone専用の演算子が来たんだぜ！ 3.16 alpha 3で試せるぜ！](news/2026/12/tech/2026-12-17-Python3.16-alpha3のNone合体演算子.md)
 - [RISC-VがISO国際規格になったんだぜ！ CPUの共通語が世界標準になったんだぜ！](news/2026/12/tech/2026-12-15-RISC-VがISO国際規格に.md)
+- [Rust製タスクマネージャーArgusが注目だぜ！ 過去の負荷も調べられるんだぜ！](news/2026/12/github-trending/2026-12-17-ArgusでWindowsの負荷を追跡.md)
 - [長尺動画をAIが切り抜くんだぜ！ AutoClipはローカル処理とMCPに対応だぜ！](news/2026/12/github-trending/2026-12-15-AutoClipで長尺動画をローカル切り抜き.md)
 - [OrcaはAIエージェントの指揮室なんだぜ！ Claude CodeやCodexを束ねるんだぜ！](news/2026/12/github-trending/2026-12-12-Orcaで複数AIエージェントを指揮.md)
 - [AGENTS.mdの次はDESIGN.mdなんだぜ！ AIに画面の世界観を渡すんだぜ！](news/2026/12/github-trending/2026-12-12-DESIGNmdでAIにデザインを伝える.md)
