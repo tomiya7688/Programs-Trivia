@@ -30,6 +30,7 @@ Programs-Triviaはトリビアだけじゃないんだぜ。
 
 ### Tech News — 技術のリリース・発表なんだぜ
 
+- [PythonにNone専用の演算子が来たんだぜ！ 3.16 alpha 3で試せるぜ！](2026/12/tech/2026-12-17-Python3.16-alpha3のNone合体演算子.md) — 2026-12-17
 - [RISC-VがISO国際規格になったんだぜ！ CPUの共通語が世界標準になったんだぜ！](2026/12/tech/2026-12-15-RISC-VがISO国際規格に.md) — 2026-12-15
 - [GitHubのコミットIDが64桁になるんだぜ！？ SHA-256リポジトリがプレビュー開始だぜ！](2026/12/tech/2026-12-06-GitHubでSHA256リポジトリがプレビュー.md) — 2026-12-06
 - [GitHub OAuthの戻り先URLに#があると認証できなくなるんだぜ！](2026/12/tech/2026-12-06-GitHub-OAuthリダイレクトのフラグメント廃止.md) — 2026-12-06
@@ -78,6 +79,7 @@ Programs-Triviaはトリビアだけじゃないんだぜ。
 
 ### GitHub Trending — 注目のリポジトリなんだぜ
 
+- [Rust製タスクマネージャーArgusが注目だぜ！ 過去の負荷も調べられるんだぜ！](2026/12/github-trending/2026-12-17-ArgusでWindowsの負荷を追跡.md) — 2026-12-17
 - [長尺動画をAIが切り抜くんだぜ！ AutoClipはローカル処理とMCPに対応だぜ！](2026/12/github-trending/2026-12-15-AutoClipで長尺動画をローカル切り抜き.md) — 2026-12-15
 - [OrcaはAIエージェントの指揮室なんだぜ！ Claude CodeやCodexを束ねるんだぜ！](2026/12/github-trending/2026-12-12-Orcaで複数AIエージェントを指揮.md) — 2026-12-12
 - [AGENTS.mdの次はDESIGN.mdなんだぜ！ AIに画面の世界観を渡すんだぜ！](2026/12/github-trending/2026-12-12-DESIGNmdでAIにデザインを伝える.md) — 2026-12-12
