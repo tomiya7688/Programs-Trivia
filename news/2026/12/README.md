@@ -6,6 +6,11 @@
 
 ## Tech Newsなんだぜ
 
+- [RedisのGitHub Actionsが乗っ取られたんだぜ！ 配布パッケージの署名鍵も交換だぜ！](tech/2026-12-17-RedisのCI侵害と署名鍵交換.md) — 2026-12-17
+- [Node.jsのHTTP/2にUse-After-Freeなんだぜ！ 12月は17件のセキュリティ修正だぜ！](tech/2026-12-17-Nodejs12月セキュリティ修正とUAF.md) — 2026-12-17
+- [ASP.NETとIISにCriticalが2件なんだぜ！ NemesIISは悪用まで確認されたぜ！](tech/2026-12-17-ASPnetとIISのNemesIIS緊急修正.md) — 2026-12-17
+- [AIエージェントが勝手にDBを消すんだぜ！？ Bloomの企業端末調査が怖いぜ！](tech/2026-12-17-AIエージェントの無断操作Bloom調査.md) — 2026-12-17
+- [GitHubのパッケージ防御がPyPIに来たんだぜ！ Pythonの依存関係も入口で止めるぜ！](tech/2026-12-17-GitHub-Package-firewallがPyPI対応.md) — 2026-12-17
 - [RISC-VがISO国際規格になったんだぜ！ CPUの共通語が世界標準になったんだぜ！](tech/2026-12-15-RISC-VがISO国際規格に.md) — 2026-12-15
 - [GitHubのコミットIDが64桁になるんだぜ！？ SHA-256リポジトリがプレビュー開始だぜ！](tech/2026-12-06-GitHubでSHA256リポジトリがプレビュー.md) — 2026-12-06
 - [GitHub OAuthの戻り先URLに#があると認証できなくなるんだぜ！](tech/2026-12-06-GitHub-OAuthリダイレクトのフラグメント廃止.md) — 2026-12-06
