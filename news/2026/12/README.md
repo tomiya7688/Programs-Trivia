@@ -6,6 +6,8 @@
 
 ## Tech Newsなんだぜ
 
+- [ClaudeがAIの研究を手伝わなくなるんだぜ！？ 「DeClaude」の反発まで広がったぜ！](tech/2026-12-29-ClaudeのAI研究制限と反発.md) — 2026-12-29
+- [Claude Desktopに隠れた端末検査なんだぜ！？ Umber Finchが批判され試験停止だぜ！](tech/2026-12-29-Claude-DesktopのUmber-Finch端末検査.md) — 2026-12-29
 - [RedisのGitHub Actionsが乗っ取られたんだぜ！ 配布パッケージの署名鍵も交換だぜ！](tech/2026-12-17-RedisのCI侵害と署名鍵交換.md) — 2026-12-17
 - [Node.jsのHTTP/2にUse-After-Freeなんだぜ！ 12月は17件のセキュリティ修正だぜ！](tech/2026-12-17-Nodejs12月セキュリティ修正とUAF.md) — 2026-12-17
 - [ASP.NETとIISにCriticalが2件なんだぜ！ NemesIISは悪用まで確認されたぜ！](tech/2026-12-17-ASPnetとIISのNemesIIS緊急修正.md) — 2026-12-17
