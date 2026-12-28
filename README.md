@@ -9,6 +9,8 @@
 トリビアだけじゃなく、技術の新しい発表やGitHubの注目リポジトリ、Tomiya製プロジェクトのニュースも書いていくんだぜ！
 
 - [ニュース一覧と編集方針](news/README.md)
+- [ClaudeがAIの研究を手伝わなくなるんだぜ！？ 「DeClaude」の反発まで広がったぜ！](news/2026/12/tech/2026-12-29-ClaudeのAI研究制限と反発.md)
+- [Claude Desktopに隠れた端末検査なんだぜ！？ Umber Finchが批判され試験停止だぜ！](news/2026/12/tech/2026-12-29-Claude-DesktopのUmber-Finch端末検査.md)
 - [RedisのGitHub Actionsが乗っ取られたんだぜ！ 配布パッケージの署名鍵も交換だぜ！](news/2026/12/tech/2026-12-17-RedisのCI侵害と署名鍵交換.md)
 - [Node.jsのHTTP/2にUse-After-Freeなんだぜ！ 12月は17件のセキュリティ修正だぜ！](news/2026/12/tech/2026-12-17-Nodejs12月セキュリティ修正とUAF.md)
 - [ASP.NETとIISにCriticalが2件なんだぜ！ NemesIISは悪用まで確認されたぜ！](news/2026/12/tech/2026-12-17-ASPnetとIISのNemesIIS緊急修正.md)
@@ -127,6 +129,7 @@
 - [#036 ChatGPTの「GPT-6」ってな、中身のモデルは一種類じゃないんだぜ！](trivia/036-ChatGPTのモデル名と中身.md)
 - [#037 人間の脳細胞を使ったコンピュータは実在するんだぜ！](trivia/037-人間の脳細胞を使うコンピュータ.md)
 - [#038 CPUのクロックってな、「はい次」の合図なんだぜ](trivia/038-CPUクロックはタイミングの合図.md)
+- [#039 チャットAIが答えることと、アプリがPCを調べることは別なんだぜ！](trivia/039-AIの回答とデスクトップアプリの権限は別物.md)
 
 ---
 
